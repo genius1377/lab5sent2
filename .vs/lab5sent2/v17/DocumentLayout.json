@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\USER\\source\\repos\\lab5sent2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{89F20F1C-9819-4D2A-BAD4-0F32DF881725}|lab5sent2\\lab5sent2.vcxproj|C:\\Users\\USER\\source\\repos\\lab5sent2\\lab5sent2\\zxc.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{89F20F1C-9819-4D2A-BAD4-0F32DF881725}|lab5sent2\\lab5sent2.vcxproj|solutionrelative:lab5sent2\\zxc.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "zxc.cpp",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\lab5sent2\\lab5sent2\\zxc.cpp",
+              "RelativeDocumentMoniker": "lab5sent2\\zxc.cpp",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\lab5sent2\\lab5sent2\\zxc.cpp",
+              "RelativeToolTip": "lab5sent2\\zxc.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD4AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-06-26T18:53:28.461Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
